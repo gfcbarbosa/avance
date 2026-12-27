@@ -1,0 +1,1 @@
+import{n}from"./pako.esm-BuB77QMn.js";import{t}from"./basedecoder-CbglVcam.js";var e=class extends t{decodeBlock(t){return n(new Uint8Array(t)).buffer}};export{e as default};
