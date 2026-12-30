@@ -1,1 +1,0 @@
-export{t as corTipo,n as graus,r as ondes,i as situacoes,a as sugestoes,o as tiposVisto}from"./catalogo-vwJwNTSB.js";

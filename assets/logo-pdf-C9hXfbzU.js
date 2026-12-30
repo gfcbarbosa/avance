@@ -1,1 +1,0 @@
-export{t as clara,n as colorida}from"./logo-pdf-Dn-qefDv.js";

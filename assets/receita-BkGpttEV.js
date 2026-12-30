@@ -1,0 +1,1 @@
+export{g as pdfReceita}from"./receita-DqoWj6A1.js";
